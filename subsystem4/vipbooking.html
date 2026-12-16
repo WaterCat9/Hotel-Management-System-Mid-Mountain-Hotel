@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VIP Payment Center</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container pay-box">
+    <h2>VIP Payment (Discount Applied)</h2>
+
+    <p>Total Payable (Discounted): <span id="showMoney" style="font-size:18px; color:#07c160;"></span> CNY</p>
+    <input type="hidden" id="totalPrice">
+
+    <div class="item">
+        <label>Payment Method</label>
+        <select id="payType">
+            <option>WeChat Pay</option>
+            <option>Alipay</option>
+        </select>
+    </div>
+
+    <div class="item">
+        <label>Payment Mode</label>
+        <select id="payMode">
+            <option>Full Payment</option>
+            <option>Pay Deposit</option>
+        </select>
+    </div>
+
+    <div class="item">
+        <label>Deposit Amount</label>
+        <input type="number" id="deposit" value="20" readonly>
+    </div>
+
+    <div id="tip" style="margin-top:15px; color:#666;"></div>
+
+    <br>
+    <button class="btn" onclick="goWechat()">WeChat Pay</button>
+    <button class="btn" onclick="goAlipay()">Alipay</button>
+
+    <br>
+    <a href="vip.html" class="back-link">← Back to VIP Center</a>
+</div>
+
+<script src="js/vipbooking.js"></script>
+</body>
+</html>

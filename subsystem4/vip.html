@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="box">
+  <h2>Hotel VIP Center & Entertainment Booking</h2>
+
+  <div class="item">
+    <label>VIP Name</label>
+    <input type="text" id="userName" placeholder="Please enter your name">
+  </div>
+
+  <div class="item">
+    <label>VIP Level</label>
+    <select id="level">
+      <option value="Regular Member">Regular Member 5% OFF</option>
+      <option value="Silver Member">Silver Member 10% OFF</option>
+      <option value="Gold Member">Gold Member 15% OFF · Priority Booking</option>
+    </select>
+  </div>
+
+  <div class="item">
+    <label>Current Points</label>
+    <input type="number" id="points" value="100" readonly>
+  </div>
+
+  <div class="item">
+    <label>Select Activity</label>
+    <select id="activity">
+      <option value="KTV">KTV ¥88</option>
+      <option value="SPA">SPA ¥128</option>
+      <option value="Gym">Gym ¥38</option>
+    </select>
+  </div>
+
+  <div class="item">
+    <label>Use Points Deduction (100 Points = ¥10)</label>
+    <input type="number" id="usePoints" value="0" min="0">
+  </div>
+
+  <button onclick="bookWithMember()">VIP Booking</button>
+  <button onclick="showRecord()">View Records</button>
+  <div id="tip" style="margin-top:20px;"></div>
+</div>
+<script src="js/vip.js"></script>
+</body>
+</html>

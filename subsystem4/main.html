@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hotel Entertainment Reservation</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/direction.css">
+</head>
+<body>
+    <body>
+<nav class="navbar" id="navbar">
+    <img src="picture/logo.jpg" alt="Mid-Mountain" class="nav-logo">
+    <ul class="nav-links">
+        <li><a href="../importantPages/index.html">Home</a ></li>
+        <li><a href="../subsystem1/html/Mid-mountain hotel.html">Dining</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="../subsystem1/html/orders.html">My Orders</a></li>
+    </ul>
+    <button class="nav-book-btn" onclick="window.location.href='booking.html'">Book Facility</button>
+</nav>
+
+<!-- 全屏首屏背景图区域 -->
+<div class="welcome-box">
+    <div class="welcome-text">
+        <h2>Welcome to Mid-mountains Hotel</h2>
+        <p>Enjoy Your Comfortable Stay</p>
+    </div>
+</div>
+
+<!-- 主体设施区域 -->
+<div class="center-box">
+    <h1>Entertainment & Facilities</h1>
+    <p>One-stop service: KTV | SPA | Gym | Pool | Cards Room</p>
+
+    <div class="facility-list">
+        <div class="facility-item" onclick="location.href='gym.html'">
+            <img src="picture/GYM.jpg" alt="GYM">
+            <div class="name" >Gym</div>
+        </div>
+        <div class="facility-item" onclick="location.href='spa.html'">
+            <img src="picture/SPA.jpg" alt="SPA">
+            <div class="name" >SPA</div>
+        </div>
+        <div class="facility-item" onclick="location.href='ktv.html'">
+            <img src="picture/KTV.jpg" alt="KTV">
+            <div class="name" >KTV</div>
+        </div>
+        <!-- 修复：补充 location.href= -->
+        <div class="facility-item" onclick="location.href='swimmingpool.html'">
+            <img src="picture/游泳池.jpg" alt="Swimming Pool">
+            <div class="name" >Swimming Pool</div>
+        </div>
+        <div class="facility-item" onclick="location.href='cardsroom.html'">
+            <img src="picture/棋牌室.jpg" alt="Cards Room">
+            <div class="name" >Cards Room</div>
+        </div>
+    </div>
+</div>
+
+<!-- 底部导航 -->
+<footer class="hotel-nav">
+    <a href="./feedback.html">Feedback</a>
+    <a href="./form-item.html">Facilities</a>
+    <a href="./vip.html">VIP Program</a>
+    <a href="./booking.html">Management</a>
+</footer>
+
+</body>
+</html>

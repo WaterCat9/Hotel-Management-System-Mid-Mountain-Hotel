@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="box">
+        <h2>Payment & Billing</h2>
+
+        <div class="item">
+            <label>Total Amount (CNY)</label>
+            <input type="number" id="totalPrice" readonly>
+        </div>
+
+        <div class="item">
+            <label>Select Payment Method</label>
+            <select id="payType">
+                <option value="Bank Card">Bank Card</option>
+                <option value="WeChat Pay">WeChat Pay</option>
+                <option value="Alipay">Alipay</option>
+            </select>
+        </div>
+
+        <div class="item">
+            <label>Select Payment Mode</label>
+            <select id="payMode">
+                <option value="Pay in Advance">Pay in Advance</option>
+                <option value="Pay at Hotel">Pay at Hotel</option>
+                <option value="Pay Deposit">Pay Deposit</option>
+            </select>
+        </div>
+
+        <div class="item">
+            <label>Deposit Amount (Deposit Only)</label>
+            <input type="number" id="deposit" value="200">
+        </div>
+
+        <p>Amount Payable: <span id="showMoney"></span> CNY</p>
+
+        <button onclick="goWechat()">WeChat Pay</button>
+        <button onclick="goAlipay()">Alipay</button>
+
+        <div id="tip"></div>
+    </div>
+
+    <script src="js/payment.js"></script>
+</body>
+</html>

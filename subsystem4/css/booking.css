@@ -1,0 +1,95 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#e2edfa 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            min-height: 100vh;
+            padding-bottom:40px;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(30, 30, 30, 0.9);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        .logo {
+            color: #c5a059;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #c5a059;
+        }
+        .box {
+            margin-top: 100px;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#222;
+        }
+        /* 单选对齐核心 */
+        .facility-item{
+            padding:14px 16px;
+            border:1px solid #eee;
+            border-radius:8px;
+            margin:10px 0;
+            cursor:pointer;
+            transition:0.2s;
+            display:flex;
+            align-items:center;
+        }
+        .facility-item input[type="radio"]{
+            width: auto;
+            margin:0 10px 0 0;
+            transform: translateY(1px);
+        }
+        .facility-item:hover{
+            border-color:#c5a059;
+            background:#fff9ec;
+        }
+        .btn-group{
+            display:flex;
+            gap:10px;
+            margin-top:20px;
+        }
+        button {
+            flex:1;
+            padding: 10px;
+            font-size: 15px;
+            border: 0;
+            border-radius: 6px;
+            background: #c5a059;
+            color: white;
+            cursor: pointer;
+            transition:0.2s;
+        }
+        button:hover{
+            background:#b8924c;
+        }

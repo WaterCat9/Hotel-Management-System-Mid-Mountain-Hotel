@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+}
+
+/* ========== 首屏全屏背景 + 高端光影特效 ========== */
+.welcome-box {
+    width: 100%;
+    height: 100vh; /* 占满整屏，下滑才看得到内容 */
+    background-image: url("../picture/酒店照片.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 多层渐变柔光蒙版（高级暗调质感） */
+.welcome-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0.15) 60%);
+    z-index: 1;
+}
+
+/* 缓慢呼吸光晕特效（高端氛围光） */
+.welcome-box::after {
+    content: "";
+    position: absolute;
+    width: 160%;
+    height: 160%;
+    top: -30%;
+    left: -30%;
+    background: radial-gradient(circle, rgba(255,210,120,0.12) 0%, transparent 60%);
+    animation: breatheGlow 8s ease-in-out infinite alternate;
+    z-index: 2;
+}
+
+@keyframes breatheGlow {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(1.15); opacity: 1; }
+}
+
+/* 文字区域 + 入场动画 + 精致发光 */
+.welcome-text {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    color: #fff;
+    animation: textShow 3s ease-out forwards;
+    opacity: 0;
+}
+
+.welcome-text h2 {
+    font-size: 52px;
+    letter-spacing: 6px;
+    margin-bottom: 22px;
+    /* 柔和金色光晕，不刺眼 */
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.6), 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.welcome-text p {
+    font-size: 24px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 6px rgba(255,255,255,0.5);
+}
+
+/* 文字从下上浮+淡入 */
+@keyframes textShow {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ========== 主体内容区域 ========== */
+.center-box {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.center-box h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #2c2c2c;
+    letter-spacing: 2px;
+}
+
+.center-box p {
+    font-size: 19px;
+    color: #777;
+    margin-bottom: 60px;
+}
+
+/* ========== 设施列表 + 图片/文字特效 ========== */
+.facility-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.facility-item {
+    width: 190px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+/* 卡片整体悬浮上浮+阴影渐变 */
+.facility-item:hover {
+    transform: translateY(-12px);
+}
+
+/* 图片样式 + 边框光晕特效 */
+.facility-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* 鼠标悬浮：图片放大+金色外光晕 */
+.facility-item:hover img {
+    transform: scale(1.03);
+    box-shadow: 0 6px 25px rgba(245, 158, 11, 0.25), 0 4px 15px rgba(0,0,0,0.18);
+}
+
+/* 设施文字样式 + 动效 */
+.facility-item .name {
+    margin-top: 14px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* 文字变色+轻微放大 */
+.facility-item:hover .name {
+    color: #f59e0b;
+    transform: scale(1.05);
+    letter-spacing: 1px;
+}
+
+/* ========== 底部导航 ========== */
+.hotel-nav {
+    width: 100%;
+    background: #232a34;
+    padding: 28px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hotel-nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 0 22px;
+    transition: color 0.3s ease;
+}
+
+.hotel-nav a:hover {
+    color: #f59e0b;
+}

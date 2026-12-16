@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="feedback-box">
+        <h3>Customer Rating & Feedback</h3>
+
+        <div>
+            <label>Service Rating:</label>
+            <select id="score">
+                <option>Very Satisfied</option>
+                <option>Satisfied</option>
+                <option>Neutral</option>
+                <option>Dissatisfied</option>
+                <option>Very Poor</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Your Suggestions:</label>
+            <textarea id="suggest" rows="3" placeholder="Please enter your feedback..."></textarea>
+        </div>
+
+        <button onclick="submitFeedback()">Submit Feedback</button>
+        <p id="feedbackResult"></p>
+    </div>
+
+   <script src="js/feedback.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+body {
+    font-family: "微软雅黑", sans-serif;
+    background: #f5f5f5;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.container, .pay-box {
+    background: #fff;
+    width: 300px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #07C160;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background: #06ad56;
+}
+
+.qrcode {
+    width: 200px;
+    height: 200px;
+    margin: 20px 0;
+    border: 1px solid #eee;
+}
+
+.tip {
+    color: #666;
+    font-size: 14px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #07C160;
+    text-decoration: none;
+}

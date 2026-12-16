@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility Status</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+        body{background:#f5f7fa;padding:40px 20px}
+        .box{max-width:600px;margin:0 auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 2px 12px #00000012}
+        h2{color:#222;margin-bottom:8px;font-size:22px}
+        .desc{color:#666;margin-bottom:20px}
+        .item{padding:18px 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between;flex-wrap:wrap}
+        .item:last-child{border-bottom:none}
+        .item h3{width:45%;font-size:17px;color:#333}
+        .item p{width:100%;margin-top:6px;color:#777;font-size:14px}
+        .status{padding:5px 12px;border-radius:20px;font-size:14px;font-weight:500}
+        .open{background:#e6f7ef;color:#009955}
+        .busy{background:#fff3e6;color:#e67700}
+        .maintain{background:#fce8e8;color:#dd3333}
+        button{margin-top:25px;padding:10px 22px;border:none;border-radius:6px;cursor:pointer;font-size:15px;background:#2979ff;color:#fff}
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Real-time Entertainment Facility Status</h2>
+    <p class="desc">Current facility availability / occupancy is as follows</p>
+    <div id="facList"></div>
+    <button onclick="location.href='booking.html'">Go To Booking Page</button>
+</div>
+
+<script>
+// 默认全部设施空闲可用
+const initData = [
+    {name:"KTV Private Room",type:"open",text:"Open",tip:"Available for booking"},
+    {name:"SPA Treatment Room",type:"open",text:"Open",tip:"Available for booking"},
+    {name:"Gym",type:"open",text:"Open",tip:"Available for booking"},
+    {name:"Swimming Pool",type:"open",text:"Open",tip:"Available for booking"},
+    {name:"Cards Room",type:"open",text:"Open",tip:"Available for booking"}
+];
+
+// 读取本地存储数据，没有则用初始全空闲数据
+let facList = JSON.parse(localStorage.getItem('facData')) || initData;
+
+// 渲染页面
+function render(){
+    let html = '';
+    facList.forEach(item=>{
+        html += `
+        <div class="item">
+            <h3>${item.name}</h3>
+            <span class="status ${item.type}">${item.text}</span>
+            <p>${item.tip}</p>
+        </div>`
+    })
+    document.getElementById('facList').innerHTML = html;
+}
+render();
+
+// 页面每次获取焦点自动刷新状态（预订页修改后立刻同步）
+window.onfocus = render;
+</script>
+</body>
+</html>
