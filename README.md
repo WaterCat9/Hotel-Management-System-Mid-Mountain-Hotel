@@ -89,8 +89,8 @@ http://localhost:8080/
 
 ## 团队与维护
 
-- 课程小组：王博奕（组长）、王振杨、陶新成、高远
-- 仓库维护：WaterCat9
+- 课程小组：WangBoyi（组长）、WangZhenyang、TaoXincheng、GaoYuan
+- 仓库维护：WaterCat9(WangBoyi)
 - 完成时间：2026 年 6 月
 - 后续整理：补全娱乐子系统与餐饮资源、修复入口链接、增加 README 和 GitHub Pages 演示
 
